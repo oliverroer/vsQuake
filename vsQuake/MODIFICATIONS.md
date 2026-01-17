@@ -4,6 +4,8 @@ This file outlines some of the modifications that have been made to the original
 
 ## Change `errno` to `lasterr`
 
+This stays!
+
 In `net_wins.c` nad `net_winpx.c` occurrences of `errno` had to be renamed to get rid of the following build errors:
 
 ```log
@@ -19,6 +21,8 @@ Here, I followed the example of the [Quake-VS2015](https://github.com/philipbuuc
 I opted for the name `lasterr`.
 
 ## Always set `id386` to `0`
+
+Fuck this. We linking objs now!
 
 Lines 64 to 68 in `quakedef.h` contain the following pre-processor directive:
 ```c
@@ -100,6 +104,8 @@ Perhaps I'll revisit this at some point...
 
 ## Comment out `Sys_LowFPPrecision` and `Sys_HighFPPrecision` in `r_main.c`
 
+Fuck this. We linking objs now!
+
 This helps resolve the following linker errors:
 ```log
 r_main.obj : error LNK2019: unresolved external symbol _Sys_LowFPPrecision referenced in function _R_RenderView_
@@ -113,6 +119,8 @@ Honestly, I just looked at what [Quake-VS2015](https://github.com/philipbuuck/Qu
 Perhaps I'll revisit this at some point...
 
 ## Remove `ifndef` guard in `sys_win.c`
+
+Fuck this. We linking objs now!
 
 `sys_win.c` had the following block of code:
 ```c

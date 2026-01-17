@@ -54,6 +54,24 @@ call cl ^
         Gdi32.lib ^
         Advapi32.lib ^
         ".\scitech\LIB\WIN32\VC\MGLLT.LIB" ^
+        ./Release/d_draw.obj ^
+        ./Release/d_draw16.obj ^
+        ./Release/d_parta.obj ^
+        ./Release/d_polysa.obj ^
+        ./Release/d_scana.obj ^
+        ./Release/d_spr8.obj ^
+        ./Release/d_varsa.obj ^
+        ./Release/math.obj ^
+        ./Release/r_aclipa.obj ^
+        ./Release/r_aliasa.obj ^
+        ./Release/r_drawa.obj ^
+        ./Release/r_edgea.obj ^
+        ./Release/r_varsa.obj ^
+        ./Release/snd_mixa.obj ^
+        ./Release/surf16.obj ^
+        ./Release/surf8.obj ^
+        ./Release/sys_wina.obj ^
+        ./Release/worlda.obj ^
     /NODEFAULTLIB:LIBC.lib
 
 move .\bin\sys_win.exe .\bin\quake.exe
